@@ -1,6 +1,6 @@
 ### Welcome to the AirBnB wiki!
 
-My Project: airbnb-kk
+My Project: Homebnb
 
 Clone: AirBnB 
 
@@ -13,19 +13,3 @@ Github: https://github.com/katyky14/AirBnB
 DB Schema: https://github.com/katyky14/AirBnB/tree/main/backend#readme
 
 Live Site: https://airbnb-kk.herokuapp.com/api/session
-
-
-`
-store = {
-    session: {},
-    spots: {
-        spotId: {
-            spotData,
-            reviews:{
-                reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
-            },
-            images: {normalizedImageData}
-        },
