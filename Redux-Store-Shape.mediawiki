@@ -1,0 +1,16 @@
+# Store
+
+store = {
+    session: {},
+    spots: {
+            spotId: {},
+
+            }
+
+     reviews: {
+               reviewId: {}
+               }
+
+
+
+}
