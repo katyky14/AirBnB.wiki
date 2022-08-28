@@ -10,6 +10,6 @@ Scorecard: https://docs.google.com/spreadsheets/d/1Iw5g5voOcvX36O89Fxv_Xz5vN_FgR
 
 Github: https://github.com/katyky14/AirBnB
 
-DB Schema: https://github.com/katyky14/AirBnB/tree/main/backend#readme
+DB Schema: https://github.com/katyky14/AirBnB/wiki/Database-Schema
 
-Live Site: https://airbnb-kk.herokuapp.com/api/session
+Live Site: https://airbnb-kk.herokuapp.com/
