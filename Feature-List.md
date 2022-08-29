@@ -9,10 +9,10 @@
 
 # Feature 1: Spots
 
-* Users can create a spot when they are logged in
-* Users can see the all their spots they have created
-* Users can update/ edit their created spots
-* Users can delete their spots
+* Homebnb is an online homestay marketplace and every user can create a listing on their properties 
+* Every new user and existing user can create, update, edit, delete their own listings
+* Spots (Full CRUD)
+
 
 
 # Feature 2: Reviews
