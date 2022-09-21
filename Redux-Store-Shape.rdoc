@@ -19,10 +19,10 @@
     Reviews: {
         Id: {
             id,
-            userId,
             spotId,
             review,
-            stars
+            stars,
+            userId
         }
     }
   }
