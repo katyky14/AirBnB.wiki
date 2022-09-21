@@ -2,7 +2,7 @@
 
     store = {
      session: {},
-     spots: {
+     spot: {
        spotId: {
            id,
            ownerId,
@@ -16,7 +16,7 @@
            previewImage,
         }
     },
-    Reviews: {
+    review: {
         Id: {
             id,
             spotId,
